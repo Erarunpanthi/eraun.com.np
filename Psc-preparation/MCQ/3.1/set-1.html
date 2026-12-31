@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Structural Engineering Set 1 – Structural Indeterminacy MCQs | PSC Nepal</title>
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/css/styles.css?v=20260924">
+  <link rel="stylesheet" href="/css/Mcq.css?v=20260924">
+  <style>
+    .page-header { text-align: center; margin-bottom: 1.5rem; }
+    .page-header h1 { color: #1a3a5c; margin-bottom: 0.5rem; }
+    .page-header p { color: #4b5563; margin: 0; }
+    .set-nav {
+      background: #f0f7ff; border: 1px solid #c9def2; border-radius: 10px;
+      padding: 1rem 1.25rem; margin-bottom: 1.25rem;
+    }
+    .set-nav ul {
+      display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+      list-style: none; margin: 0; padding: 0;
+    }
+    .set-nav li { background: transparent; box-shadow: none; margin: 0; padding: 0; }
+    .set-nav a { color: #2d6a9f; font-weight: 600; text-decoration: none; }
+    .set-nav a:hover, .set-nav a:focus { text-decoration: underline; }
+    .source-note {
+      background: #fffbeb; border: 1px solid #fde68a; border-left: 4px solid #d97706;
+      border-radius: 8px; padding: 0.9rem 1.1rem; margin-bottom: 1.75rem;
+      text-align: left; color: #4b5563; line-height: 1.6;
+    }
+    .source-note strong { color: #92400e; }
+    .source-note a { color: #1d4ed8; }
+    .topic-section { margin: 2rem 0; scroll-margin-top: 1rem; }
+    .topic-heading {
+      border-bottom: 2px dashed #cbd5e1; color: #1a3a5c;
+      margin: 0 0 1.1rem; padding-bottom: 0.55rem; font-size: 1.35rem;
+    }
+    .card + .card { margin-top: 1.25rem; }
+    .question-label {
+      color: #2e7d32; display: block; font-size: 0.85rem; font-weight: 700;
+      letter-spacing: 0.04em; margin-bottom: 0.5rem; text-transform: uppercase;
+    }
+    .question-text { margin-top: 0; }
+    .mcq-options {
+      background: #f8fafc; border-radius: 8px; margin: 0 0 1rem;
+      padding: 0.9rem 1.25rem 0.9rem 2.6rem; text-align: left;
+    }
+    .mcq-options li { padding: 0.25rem 0; line-height: 1.5; }
+    .answer p { margin: 0.55rem 0 0; font-size: 0.95rem; color: #374151; }
+    .topic-pager {
+      display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center;
+      margin-top: 2.5rem; padding-top: 1.25rem; border-top: 2px solid #e0e0e0;
+    }
+    .topic-pager button {
+      background: #388E3C; color: #fff; border: none; padding: 8px 16px;
+      font-weight: 600; cursor: pointer; border-radius: 8px;
+    }
+    .topic-pager button:hover { background: #2E7D32; }
+  </style>
+</head>
+<body>
+  <a class="syllabus-skip-link" href="#main-content">Skip to main content</a>
+  <div id="navbar"></div>
+  <main id="main-content" class="container">
+    <header class="page-header">
+      <h1>Set 1 – Structural Indeterminacy</h1>
+      <p>62 practice MCQs on static and kinematic indeterminacy, plane and space trusses, beams, frames, hinges, supports and compatibility.</p>
+    </header>
+    <nav class="set-nav" aria-label="Structural Engineering MCQ sets">
+      <ul>
+        <li><a href="/Psc-preparation/MCQ/3.1/">All Structural Engineering Sets</a></li>
+        <li><a href="/Psc-preparation/MCQ/3.1/set-1.html">Set 1 – Structural Indeterminacy</a></li>
+        <li><a href="/Psc-preparation/MCQ/3.1/set-2.html">Set 2 – Structure PYQ</a></li>
+        <li><a href="/Psc-preparation/MCQ/3.1">General Structural MCQ</a></li>
+        <li><a href="/Psc-preparation/MCQ/">All MCQ Topics</a></li>
+      </ul>
+    </nav>
+    <div class="source-note"><strong>Source:</strong> <a href="https://www.studocu.com/row/document/pokhara-university/structural-engineering/structural-indeterminacy-100-mcqs-loksewa-exam-practice-set/182875415" target="_blank" rel="noopener">Structural Indeterminacy 100 MCQs: Loksewa Exam Practice Set</a>. This page reproduces the 62 questions whose text and all four options are readable in the publicly available preview, keeping the source numbering (Q001–Q014, Q023–Q027, Q029–Q030, Q033–Q038, Q047–Q062, Q071–Q082, Q086 and Q095–Q100). Questions 015–022, 039–046, 063–070 and 087–094 sit behind the publisher's paywall and are not included. The source prints four reaction components and a second-degree indeterminacy for a fixed beam (its Q028, Q031 and Q032); those three items are left out because they follow a beam-plane count that differs from the usual 2D counting. Three printed answer keys that conflict with the counting formulas shown in the source itself (Q055, Q056, Q079) are corrected, with the correction noted below the answer.</div>
+            <section class="topic-section" id="section-1" aria-labelledby="section-1-heading">
+                <h2 class="topic-heading" id="section-1-heading">Fundamentals and Definitions</h2>
+                <article class="card">
+                    <span class="question-label">Q001</span>
+                    <p class="question-text"><strong>A structure is statically determinate when:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>All reactions are zero</li>
+                        <li>All internal forces and reactions can be found using equilibrium equations alone</li>
+                        <li>It has no deformation</li>
+                        <li>It has no support</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. All internal forces and reactions can be found using equilibrium equations alone</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q002</span>
+                    <p class="question-text"><strong>A statically indeterminate structure requires:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Only equations of equilibrium</li>
+                        <li>Only geometry</li>
+                        <li>Equilibrium equations plus compatibility and force-deformation relations</li>
+                        <li>Only the bending moment diagram</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. Equilibrium equations plus compatibility and force-deformation relations</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q003</span>
+                    <p class="question-text"><strong>The degree of static indeterminacy (DSI) is the number of:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Independent displacement components</li>
+                        <li>Redundant force unknowns</li>
+                        <li>Members in the structure</li>
+                        <li>Support settlements</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Redundant force unknowns</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q004</span>
+                    <p class="question-text"><strong>The degree of kinematic indeterminacy (DKI) is the number of:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Independent joint displacement components</li>
+                        <li>Redundant reactions</li>
+                        <li>Equilibrium equations</li>
+                        <li>Plastic hinges</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Independent joint displacement components</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q005</span>
+                    <p class="question-text"><strong>For a plane structure in general, the number of independent equilibrium equations is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                        <li>6</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 3</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q006</span>
+                    <p class="question-text"><strong>For a space structure in general, the number of independent equilibrium equations is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>2</li>
+                        <li>3</li>
+                        <li>4</li>
+                        <li>6</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>D. 6</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q007</span>
+                    <p class="question-text"><strong>A simply supported beam with a pin and a roller is usually:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Externally determinate</li>
+                        <li>Externally indeterminate to degree 1</li>
+                        <li>Externally indeterminate to degree 2</li>
+                        <li>Unstable</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Externally determinate</strong></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-2" aria-labelledby="section-2-heading">
+                <h2 class="topic-heading" id="section-2-heading">Plane and Space Trusses</h2>
+                <article class="card">
+                    <span class="question-label">Q008</span>
+                    <p class="question-text"><strong>A plane pin-jointed truss is statically determinate when:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>m + r = 2j</li>
+                        <li>m + r = 3j</li>
+                        <li>m = 3j + r</li>
+                        <li>m + 2r = 3j</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. m + r = 2j</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q009</span>
+                    <p class="question-text"><strong>In the plane-truss relation, m represents:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Number of supports</li>
+                        <li>Number of members</li>
+                        <li>Number of joints</li>
+                        <li>Number of load cases</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Number of members</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q010</span>
+                    <p class="question-text"><strong>In the plane-truss relation, j represents:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Number of joints</li>
+                        <li>Number of members</li>
+                        <li>Number of reactions</li>
+                        <li>Number of panels</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Number of joints</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q011</span>
+                    <p class="question-text"><strong>In the plane-truss relation, r represents:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Number of redundants</li>
+                        <li>Number of reactions</li>
+                        <li>Number of hinges</li>
+                        <li>Number of supports only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Number of reactions</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q012</span>
+                    <p class="question-text"><strong>For a plane truss, DSI is given by:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>m + r − 2j</li>
+                        <li>m + r − 3j</li>
+                        <li>3m + r − 2j</li>
+                        <li>2j − m − r</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. m + r − 2j</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q013</span>
+                    <p class="question-text"><strong>For a space truss, DSI is given by:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>m + r − 2j</li>
+                        <li>m + r − 3j</li>
+                        <li>3m + r − 3j</li>
+                        <li>2m + r − 3j</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. m + r − 3j</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q014</span>
+                    <p class="question-text"><strong>A plane truss is externally determinate if its support reactions are:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>More than three</li>
+                        <li>Exactly three and properly arranged</li>
+                        <li>Exactly four</li>
+                        <li>Always two</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Exactly three and properly arranged</strong></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-3" aria-labelledby="section-3-heading">
+                <h2 class="topic-heading" id="section-3-heading">Beams, Frames, Hinges and Supports</h2>
+                <article class="card">
+                    <span class="question-label">Q023</span>
+                    <p class="question-text"><strong>For a plane rigid-jointed frame without internal releases, DSI is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>3m + r − 3j</li>
+                        <li>m + r − 2j</li>
+                        <li>2m + r − 3j</li>
+                        <li>3j − r</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. 3m + r − 3j</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q024</span>
+                    <p class="question-text"><strong>In the plane-frame DSI expression, m denotes:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Number of members</li>
+                        <li>Number of joints</li>
+                        <li>Number of supports</li>
+                        <li>Number of hinges only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Number of members</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q025</span>
+                    <p class="question-text"><strong>For a plane rigid frame, each joint equilibrium provides how many equations?</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                        <li>6</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 3</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q026</span>
+                    <p class="question-text"><strong>For a plane rigid frame, the three joint equilibrium equations are:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>ΣFx = 0, ΣFy = 0, ΣM = 0</li>
+                        <li>ΣFx = 0, ΣFy = 0, ΣT = 0</li>
+                        <li>ΣM = 0 only</li>
+                        <li>ΣFx = 0 only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. ΣFx = 0, ΣFy = 0, ΣM = 0</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q027</span>
+                    <p class="question-text"><strong>For a plane rigid frame, DSI = 3m + r − 3j is applicable when:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>There are no internal hinges/releases</li>
+                        <li>All members are pin-jointed</li>
+                        <li>It is a space frame</li>
+                        <li>Axial deformation is ignored</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. There are no internal hinges/releases</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q029</span>
+                    <p class="question-text"><strong>A propped cantilever beam has how many external reaction components in 2D?</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>2</li>
+                        <li>3</li>
+                        <li>4</li>
+                        <li>5</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 4</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q030</span>
+                    <p class="question-text"><strong>The external DSI of a propped cantilever beam is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. 1</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q033</span>
+                    <p class="question-text"><strong>A cantilever beam fixed at one end has reaction components:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                        <li>4</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 3</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q034</span>
+                    <p class="question-text"><strong>A cantilever beam carrying arbitrary vertical loading is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Externally determinate</li>
+                        <li>Externally indeterminate</li>
+                        <li>A mechanism</li>
+                        <li>Always internally indeterminate</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Externally determinate</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q035</span>
+                    <p class="question-text"><strong>A continuous beam over three simple supports has, in the usual 2D idealisation, external DSI:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. 1</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q036</span>
+                    <p class="question-text"><strong>A beam fixed at both ends has vertical, horizontal and moment reactions at:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>One end only</li>
+                        <li>Both ends</li>
+                        <li>Neither end</li>
+                        <li>Midspan</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Both ends</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q037</span>
+                    <p class="question-text"><strong>An internal hinge in a beam can transfer:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Bending moment only</li>
+                        <li>Axial force and shear, but not bending moment</li>
+                        <li>No force of any kind</li>
+                        <li>Only torsion</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Axial force and shear, but not bending moment</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q038</span>
+                    <p class="question-text"><strong>At an ideal internal hinge, the bending moment is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Maximum</li>
+                        <li>Minimum but nonzero</li>
+                        <li>Zero</li>
+                        <li>Constant</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. Zero</strong></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-4" aria-labelledby="section-4-heading">
+                <h2 class="topic-heading" id="section-4-heading">Kinematic Indeterminacy and Restraints</h2>
+                <article class="card">
+                    <span class="question-label">Q047</span>
+                    <p class="question-text"><strong>In beam analysis with axial deformation neglected, the joint displacement components usually counted are:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Horizontal translation and torsion</li>
+                        <li>Vertical translation and rotation</li>
+                        <li>Three translations</li>
+                        <li>Only axial translation</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Vertical translation and rotation</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q048</span>
+                    <p class="question-text"><strong>A fixed support in a plane restrains:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Horizontal translation only</li>
+                        <li>Vertical translation only</li>
+                        <li>Both translations and rotation</li>
+                        <li>Rotation only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. Both translations and rotation</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q049</span>
+                    <p class="question-text"><strong>A pin support in a plane restrains:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Both translations but permits rotation</li>
+                        <li>Rotation but permits translations</li>
+                        <li>All three freedoms</li>
+                        <li>No freedom</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Both translations but permits rotation</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q050</span>
+                    <p class="question-text"><strong>A roller support on a horizontal surface restrains:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Horizontal translation only</li>
+                        <li>Vertical translation only</li>
+                        <li>Rotation only</li>
+                        <li>Both translations</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Vertical translation only</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q051</span>
+                    <p class="question-text"><strong>A fixed end of a beam contributes how many restrained beam DOFs (vertical translation and rotation model)?</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                        <li>4</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. 2</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q052</span>
+                    <p class="question-text"><strong>A simple support of a beam in the usual vertical-bending model restrains:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Rotation only</li>
+                        <li>Vertical translation</li>
+                        <li>Both rotation and vertical translation</li>
+                        <li>Neither</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Vertical translation</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q053</span>
+                    <p class="question-text"><strong>A beam with both ends fixed has DKI, neglecting axial deformation:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. 0</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q054</span>
+                    <p class="question-text"><strong>A propped cantilever beam has DKI, neglecting axial deformation:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. 1</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q055</span>
+                    <p class="question-text"><strong>A simply supported beam has DKI, neglecting axial deformation:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 2</strong><p>Key corrected: the source prints B. 1, but with axial deformation neglected both end rotations are free, so two independent displacement components exist and DKI = 2.</p></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q056</span>
+                    <p class="question-text"><strong>A cantilever beam has DKI, neglecting axial deformation, if the free-end vertical displacement and rotation are allowed:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 2</strong><p>Key corrected: the source prints B. 1, but the permitted free-end vertical translation and rotation are two independent displacement components, so DKI = 2.</p></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-5" aria-labelledby="section-5-heading">
+                <h2 class="topic-heading" id="section-5-heading">Analysis Methods and Compatibility</h2>
+                <article class="card">
+                    <span class="question-label">Q057</span>
+                    <p class="question-text"><strong>Can DKI be negative in a correctly counted stable structural model?</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Yes, always</li>
+                        <li>Yes, for every indeterminate structure</li>
+                        <li>No; a negative result signals an inconsistent count or modelling assumption</li>
+                        <li>Only for trusses</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. No; a negative result signals an inconsistent count or modelling assumption</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q058</span>
+                    <p class="question-text"><strong>A negative value of DSI from a counting formula usually indicates:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>A highly indeterminate structure</li>
+                        <li>A possible mechanism, instability, or invalid assumptions</li>
+                        <li>A determinate structure</li>
+                        <li>A fixed support</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. A possible mechanism, instability, or invalid assumptions</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q059</span>
+                    <p class="question-text"><strong>A structure with DSI = 0 is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Necessarily stable and determinate</li>
+                        <li>Statically determinate by count, but stability must also be checked</li>
+                        <li>Always unstable</li>
+                        <li>Always a mechanism</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Statically determinate by count, but stability must also be checked</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q060</span>
+                    <p class="question-text"><strong>A structure with DSI greater than zero is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Statically indeterminate by that count</li>
+                        <li>Always unstable</li>
+                        <li>Always a truss</li>
+                        <li>Kinematically determinate</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Statically indeterminate by that count</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q061</span>
+                    <p class="question-text"><strong>A statically indeterminate structure is analysed using:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Compatibility of deformations</li>
+                        <li>Only Newton&#x27;s laws</li>
+                        <li>Only geometry</li>
+                        <li>Only support reactions</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Compatibility of deformations</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q062</span>
+                    <p class="question-text"><strong>The force method is also known as the:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Displacement method</li>
+                        <li>Flexibility method</li>
+                        <li>Stiffness method</li>
+                        <li>Slope-deflection method only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Flexibility method</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q071</span>
+                    <p class="question-text"><strong>For an axially loaded member, axial rigidity is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>EI</li>
+                        <li>EA</li>
+                        <li>GJ</li>
+                        <li>E/I</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. EA</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q072</span>
+                    <p class="question-text"><strong>For a circular shaft, torsional rigidity is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>EI</li>
+                        <li>EA</li>
+                        <li>GJ</li>
+                        <li>PL</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. GJ</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q073</span>
+                    <p class="question-text"><strong>A redundant reaction is a reaction that:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Can be found from equilibrium alone</li>
+                        <li>Exceeds the independent equilibrium requirements</li>
+                        <li>Is always zero</li>
+                        <li>Acts only horizontally</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. Exceeds the independent equilibrium requirements</strong></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-6" aria-labelledby="section-6-heading">
+                <h2 class="topic-heading" id="section-6-heading">External and Internal Indeterminacy</h2>
+                <article class="card">
+                    <span class="question-label">Q074</span>
+                    <p class="question-text"><strong>External indeterminacy is caused by:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Excess support reaction components</li>
+                        <li>Excess members only</li>
+                        <li>Excess joints only</li>
+                        <li>Large deflection</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Excess support reaction components</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q075</span>
+                    <p class="question-text"><strong>Internal indeterminacy is associated mainly with:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Excess members or internal force redundants</li>
+                        <li>Excess support reactions only</li>
+                        <li>Support settlement</li>
+                        <li>Temperature only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Excess members or internal force redundants</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q076</span>
+                    <p class="question-text"><strong>A structure may be externally determinate but internally indeterminate:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Yes</li>
+                        <li>No, never</li>
+                        <li>Only for beams</li>
+                        <li>Only for arches</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Yes</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q077</span>
+                    <p class="question-text"><strong>A structure may be externally indeterminate but internally determinate:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Yes</li>
+                        <li>No, never</li>
+                        <li>Only for space trusses</li>
+                        <li>Only if unloaded</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Yes</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q078</span>
+                    <p class="question-text"><strong>For a plane truss, if r = 3, external DSI is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. 0</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q079</span>
+                    <p class="question-text"><strong>For a plane truss, if r = 5 and the supports are stable, external DSI is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>0</li>
+                        <li>1</li>
+                        <li>2</li>
+                        <li>3</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>C. 2</strong><p>Key corrected: the source prints B. 1, but for a plane truss external DSI = r − 3 = 5 − 3 = 2.</p></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q080</span>
+                    <p class="question-text"><strong>For a space truss, the minimum number of independent reaction components for external determinacy is generally:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>3</li>
+                        <li>4</li>
+                        <li>5</li>
+                        <li>6</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>D. 6</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q081</span>
+                    <p class="question-text"><strong>For a space truss, internal DSI is commonly:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>m − (3j − 6)</li>
+                        <li>m − (2j − 3)</li>
+                        <li>r − 3</li>
+                        <li>3j − r</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. m − (3j − 6)</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q082</span>
+                    <p class="question-text"><strong>For a space truss, external DSI is commonly:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>r − 3</li>
+                        <li>r − 6</li>
+                        <li>m − 3j</li>
+                        <li>3j − r</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>B. r − 6</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q086</span>
+                    <p class="question-text"><strong>For a plane rigid frame without internal releases, the commonly used DSI expression is:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>3m + r − 3j</li>
+                        <li>m + r − 2j</li>
+                        <li>2m + r − 3j</li>
+                        <li>3j − r</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. 3m + r − 3j</strong></div>
+                </article>
+            </section>
+            <section class="topic-section" id="section-7" aria-labelledby="section-7-heading">
+                <h2 class="topic-heading" id="section-7-heading">Structural Behaviour and Applications</h2>
+                <article class="card">
+                    <span class="question-label">Q095</span>
+                    <p class="question-text"><strong>The degree of static indeterminacy of a two-hinged arch is reduced by:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Adding a crown hinge</li>
+                        <li>Removing a support</li>
+                        <li>Fixing the crown</li>
+                        <li>Increasing the span</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Adding a crown hinge</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q096</span>
+                    <p class="question-text"><strong>A fixed beam becomes a propped cantilever if:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>One end moment restraint is released but translation remains fixed</li>
+                        <li>One support is removed entirely</li>
+                        <li>Both ends become rollers</li>
+                        <li>A hinge is added at midspan</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. One end moment restraint is released but translation remains fixed</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q097</span>
+                    <p class="question-text"><strong>The method of consistent deformations is another name for:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Force method</li>
+                        <li>Stiffness method</li>
+                        <li>Moment distribution method</li>
+                        <li>Unit-load method only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Force method</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q098</span>
+                    <p class="question-text"><strong>The principle of superposition is applicable to:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Linear elastic structures under small-displacement assumptions</li>
+                        <li>All nonlinear structures</li>
+                        <li>Plastic collapse only</li>
+                        <li>Unstable structures only</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Linear elastic structures under small-displacement assumptions</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q099</span>
+                    <p class="question-text"><strong>A support settlement in an indeterminate structure can produce:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Additional member forces</li>
+                        <li>No effect under any condition</li>
+                        <li>Only axial force in every member</li>
+                        <li>Zero displacement</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Additional member forces</strong></div>
+                </article>
+                <article class="card">
+                    <span class="question-label">Q100</span>
+                    <p class="question-text"><strong>Temperature change in a restrained indeterminate structure may produce:</strong></p>
+                    <ol class="mcq-options" type="A">
+                        <li>Thermal stresses and internal forces</li>
+                        <li>No stress ever</li>
+                        <li>Only dead load</li>
+                        <li>Only support reaction in a determinate structure</li>
+                    </ol>
+                    <div class="options"><button class="nav-btn" type="button">Show Answer</button></div>
+                    <div class="answer"><strong>A. Thermal stresses and internal forces</strong></div>
+                </article>
+            </section>
+    <div class="topic-pager">
+      <button type="button" onclick="location.href='/Psc-preparation/MCQ/3.1/'">↑ All Sets</button>
+      <button type="button" onclick="location.href='/Psc-preparation/MCQ/'">All MCQ Topics</button>
+      <button type="button" onclick="location.href='/Psc-preparation/Test/3.1-1'">Timed Test: CG &amp; Inertia →</button>
+    </div>
+  </main>
+
+  <button class="top-btn" type="button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Back to Top" aria-label="Back to top">↑</button>
+  <div id="social-section"></div>
+  <div id="footer"></div>
+  <script src="/js/logo.js?v=20261101" defer></script>
+  <script src="/js/layout.js?v=20260924" defer></script>
+  <script src="/js/lazy-load.js" defer></script>
+  <script src="/js/text-protect.js" defer></script>
+  <script src="/js/mcq-script.js?v=20260924" defer></script>
+</body>
+</html>
