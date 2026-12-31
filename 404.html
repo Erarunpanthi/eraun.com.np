@@ -432,6 +432,16 @@
                 return;
             }
 
+            // Resolve the clean URLs for the Structural Engineering MCQ sets.
+            if (/^\/Psc-preparation\/MCQ\/3\.1\/?$/.test(path)) {
+                location.replace('/Psc-preparation/MCQ/3.1/index.html');
+                return;
+            }
+            if (/^\/Psc-preparation\/MCQ\/3\.1\/set-[12]\/?$/.test(path)) {
+                location.replace(path.replace(/\/$/, '') + '.html');
+                return;
+            }
+
             // Don't redirect if it's a real file (has extension)
             if (/\.\w+$/.test(path)) return;
 

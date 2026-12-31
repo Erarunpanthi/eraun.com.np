@@ -17,6 +17,10 @@ RewriteRule ^Psc-preparation/Subjective-Note/3\.3/?$ /Psc-preparation/Subjective
 # Serve the clean URL for Structural Engineering test set 1.
 RewriteRule ^Psc-preparation/Test/3\.1-1/?$ /Psc-preparation/Test/3.1-1.html [L]
 
+# Serve clean URLs for the Structural Engineering MCQ sets.
+RewriteRule ^Psc-preparation/MCQ/3\.1/?$ /Psc-preparation/MCQ/3.1/index.html [L]
+RewriteRule ^Psc-preparation/MCQ/3\.1/(set-[12])/?$ /Psc-preparation/MCQ/3.1/$1.html [L]
+
 # Remove trailing slash except for real directories
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_URI} .+/$
